@@ -28,8 +28,10 @@ The expected use of the package should consist of following steps:
 
 Please, go to the following links for more information about this project:
 1. http://adsabs.harvard.edu/abs/2014EGUGA..1611911Z
+
 2. http://www.irstv.fr/en/phd-thesis/current-thesis/174-bahtiyor-zohidov-cerma-ensa-nantes-2?showall=1&limitstart=
 
 Similar works:
 1. http://www.pnas.org/content/110/8/2741.full
+
 2. http://www.tau.ac.il/~pinhas/papers/2008/Zinevitz_et_al_AWR_2008.pdf
