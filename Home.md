@@ -23,9 +23,9 @@ The expected contents of the package should consist of following steps:
 
 3. Evaluation(done)
 
-4. Real microwave signal acquisition (undone)
+4. Real microwave signal module (undone)
 
-5. City coordinate adapter (undone)
+5. City coordinate adapter module (undone)
 
 #Additional info
 Please, go to the following links for additional information about this project:
