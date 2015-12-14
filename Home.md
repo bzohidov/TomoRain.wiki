@@ -20,11 +20,11 @@ PACKAGE USAGE
 Notice, the package is under development!
 
 The expected use of the package should consist of following steps:
-	1. Signal generator (done);
-        2. Rainfall retrieval model(done);
-        3. Evaluation(done);
-	4. Real microwave signal acquisition (undone);
-	5. City coordinate adapter (undone).
+1. Signal generator (done);
+2. Rainfall retrieval model(done);
+3. Evaluation(done);
+4. Real microwave signal acquisition (undone);
+5. City coordinate adapter (undone).
 
 Please, go to the following links for additional information about this project:
 * http://adsabs.harvard.edu/abs/2014EGUGA..1611911Z
