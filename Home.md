@@ -1,6 +1,5 @@
 ## Welcome to the TomoRain wiki!
 
-====================
 TomoRain 2013 - 2015
 ====================
 The purpose of this project is to build a physical model for real-time rainfall monitoring over urban areas using signal attenuation data from cellular networks;
@@ -13,7 +12,6 @@ Expected results:
 - Cell phone networks as an alternative technique for urban rainfall monitoring in locations where weather radars do not exist;
 - Cell phone networks as an integrative technique for improving the accuracy of rainfall measurement made by weather radar ( e.g., Meteo France).
 
-=============
 Package usage
 =============
 
