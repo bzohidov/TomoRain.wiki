@@ -1,4 +1,4 @@
-Welcome to the TomoRain wiki!
+## Welcome to the TomoRain wiki!
 
 ====================
 TomoRain 2013 - 2015
@@ -13,18 +13,21 @@ Expected results:
 - Cell phone networks as an alternative technique for urban rainfall monitoring in locations where weather radars do not exist;
 - Cell phone networks as an integrative technique for improving the accuracy of rainfall measurement made by weather radar ( e.g., Meteo France).
 
-
 PACKAGE USAGE
 =============
 
 Notice, the package is under development!
 
-The expected use of the package should consist of following steps:
-1. Signal generator (done);
-2. Rainfall retrieval model(done);
-3. Evaluation(done);
-4. Real microwave signal acquisition (undone);
-5. City coordinate adapter (undone).
+The expected contents of the package should consist of following steps:
+1. Signal generator (done)
+
+2. Rainfall retrieval model(done)
+
+3. Evaluation(done)
+
+4. Real microwave signal acquisition (undone)
+
+5. City coordinate adapter (undone)
 
 Please, go to the following links for additional information about this project:
 * http://adsabs.harvard.edu/abs/2014EGUGA..1611911Z
