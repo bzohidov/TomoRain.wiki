@@ -17,15 +17,15 @@ Notice, the package is under development!
 
 The expected contents of the package should consist of following steps:
 
-1. Signal generator (done)
+1. Signal generator (finished)
 
-2. Rainfall retrieval model(done)
+2. Rainfall retrieval model (finished)
 
-3. Evaluation(done)
+3. Evaluation (finished)
 
-4. Real microwave signal module (undone)
+4. Real microwave signal module (under dev.)
 
-5. City coordinate adapter module (undone)
+5. City coordinate adapter module (under dev.)
 
 #Additional info
 Please, go to the following links for additional information about this project:
