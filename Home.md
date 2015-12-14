@@ -13,7 +13,8 @@ Expected results:
 - Cell phone networks as an alternative technique for urban rainfall monitoring in locations where weather radars do not exist;
 - Cell phone networks as an integrative technique for improving the accuracy of rainfall measurement made by weather radar ( e.g., Meteo France).
 
-PACKAGE USAGE
+=============
+Package usage
 =============
 
 Notice, the package is under development!
@@ -29,6 +30,9 @@ The expected contents of the package should consist of following steps:
 
 5. City coordinate adapter (undone)
 
+===============
+Additional info
+===============
 Please, go to the following links for additional information about this project:
 * http://adsabs.harvard.edu/abs/2014EGUGA..1611911Z
 
