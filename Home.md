@@ -26,7 +26,7 @@ The expected use of the package should consist of following steps:
 	4. Real microwave signal acquisition (undone);
 	5. City coordinate adapter (undone).
 
-Please, go to the following links for more information about this project:
+Please, go to the following links for additional information about this project:
 * http://adsabs.harvard.edu/abs/2014EGUGA..1611911Z
 
 * http://www.irstv.fr/en/phd-thesis/current-thesis/174-bahtiyor-zohidov-cerma-ensa-nantes-2?showall=1&limitstart=
